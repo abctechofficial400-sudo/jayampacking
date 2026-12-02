@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-6 -6 112 112" role="img" aria-label="Jayam Packaging mark">
+  <!-- Isometric cube drawn as three interlocking strokes (rotational symmetry, 120°) -->
+  <g fill="none" stroke="#0F1F3D" stroke-width="11" stroke-linejoin="miter" stroke-miterlimit="10">
+    <polyline points="50,50 12,28 50,6 70.9,18.1"/>
+    <polyline points="50,50 88,28 88,72 67.2,84.1"/>
+    <polyline points="50,50 50,94 12,72 11.9,47.9"/>
+  </g>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 112" role="img" aria-label="Jayam Packaging">
+  <!-- Reversed logo for dark backgrounds -->
+  <g transform="translate(6 6)" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linejoin="miter" stroke-miterlimit="10">
+    <polyline points="50,50 12,28 50,6 70.9,18.1"/>
+    <polyline points="50,50 88,28 88,72 67.2,84.1"/>
+    <polyline points="50,50 50,94 12,72 11.9,47.9"/>
+  </g>
+  <text x="124" y="66" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-weight="800" font-size="60" letter-spacing="2" fill="#EF7622">JAYAM</text>
+  <text x="127" y="96" font-family="Montserrat, 'Segoe UI', Arial, sans-serif" font-weight="700" font-size="19.5" letter-spacing="9.6" fill="#FFFFFF">PACKAGING</text>
+</svg>
